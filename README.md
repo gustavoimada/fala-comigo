@@ -53,3 +53,5 @@ After the project was completed, the team had the opportunity to present FalaCom
 ## Repository Scope
 
 This repository is a portfolio archive for the FalaComigo product. The original Swift source code is not available in this archive; the repository preserves the product vision, technical context and interface evidence.
+
+It also includes a small, clearly identified [Swift portfolio sample](Sources/FalaComigoPortfolio.swift) that models the documented communication flows. It exists to preserve the project technical context and is not presented as the original application source.
