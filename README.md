@@ -1,4 +1,4 @@
-# FalaComigo
+# FalaComigo Project
 
 ![Platform](https://img.shields.io/badge/Platform-iOS-000000?logo=apple&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-Swift-F05138?logo=swift&logoColor=white)
